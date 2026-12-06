@@ -2,11 +2,10 @@ from pair import Pair
 
 def main() -> None:
     errors = False
-
     # TODO construct a Pair[int, str] object, passing 2005 as the first
     # constructor argument and 'Pride and Prejudice' as the second constructor
     # argument.
-    movie = 
+    movie = Pair[int,str](2005,'Pride and Prejudice')
 
     year = movie.first()
     if year != 2005:
